@@ -6,4 +6,5 @@ public class ChallengeRequest extends ApiModel {
     public String email;
     public String phoneNumber;
     public String smsChannel;
+    public Boolean skipEnrollment;
 }
