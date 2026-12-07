@@ -1,6 +1,6 @@
 package com.authsignal.model;
 
-import java.util.HashMap;
+import java.util.Map;
 
 public class WebhookEvent {
     public int version;
@@ -9,5 +9,5 @@ public class WebhookEvent {
     public String source;
     public String time;
     public String tenantId;
-    public HashMap<String, String> data;
+    public Map<String, Object> data;
 }
