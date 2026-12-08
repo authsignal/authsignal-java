@@ -17,4 +17,5 @@ public class ChallengeRequest extends ApiModel {
     public String userAgent;
     public Map<String, Object> custom;
     public String scope;
+    public Boolean skipEnrollment;
 }
